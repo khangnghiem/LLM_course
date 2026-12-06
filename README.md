@@ -47,7 +47,9 @@ It combines **mathematical foundations**, **architectural details**, and **hands
 - **Data preprocessing and visualization** utilities  
 - **Interactive Plotly v6 sibling cells** (`plotly>=6.0.0,<7.0.0`, `anywidget`) inserted directly after every Matplotlib/Seaborn rendering cell across all 228 plotting notebooks (642 cells total), tagged `plotly-v6` (`# Plotly v6 interactive version`). Each Plotly cell reuses variables already computed by the preceding cell (no duplicate training/model reloads); incomplete `*_helper.ipynb` challenge notebooks include matching syntactically valid `# TODO` Plotly v6 skeletons.
 
-### Environment Setup (`uv`)
+### Environment Setup (`uv`, Python 3.13)
+
+Targets **Python 3.13** (`>=3.13,<3.14`) with AMD ROCm 10.2.0 PyTorch wheels on Windows and standard PyTorch wheels on macOS:
 
 ```bash
 uv sync

@@ -3,15 +3,15 @@ name = "llm-course"
 version = "0.1.0"
 description = "Code and notebooks for Deep Understanding of Large Language Models (LLMs)"
 readme = "README.md"
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.13,<3.14"
 dependencies = [
     "torch[device-gfx1201]==2.15.0+rocm10.2.0; sys_platform == 'win32'",
     "torchvision[device-gfx1201]==0.29.2+rocm10.2.0; sys_platform == 'win32'",
     "torchaudio==2.11.1+rocm10.2.0; sys_platform == 'win32'",
     "rocm[libraries,device-gfx1201]==10.2.0; sys_platform == 'win32'",
-    "torch==2.2.2; sys_platform != 'win32'",
-    "torchvision==0.17.2; sys_platform != 'win32'",
-    "torchaudio==2.2.2; sys_platform != 'win32'",
+    "torch>=2.2.2; sys_platform != 'win32'",
+    "torchvision>=0.17.2; sys_platform != 'win32'",
+    "torchaudio>=2.2.2; sys_platform != 'win32'",
     "torchinfo>=1.8.0",
     "transformers>=4.40.0,<5.0.0",
     "datasets>=2.18.0",
@@ -25,8 +25,8 @@ dependencies = [
     "mauve-text>=0.4.0",
     "datatrove>=0.1.0",
     "scikit-learn>=1.4.0",
-    "scipy>=1.11.0,<1.14.0",
-    "numpy>=1.24.0,<2.0.0",
+    "scipy>=1.14.1",
+    "numpy>=2.1.0",
     "pandas>=2.1.0",
     "matplotlib>=3.8.0",
     "matplotlib-inline>=0.1.6",
