@@ -44,7 +44,14 @@ It combines **mathematical foundations**, **architectural details**, and **hands
 - All **lecture code** organized by course section and video  
 - **Code Challenge solutions** — complete, commented Python scripts  
 - **Custom PyTorch implementations** of LLM building blocks  
-- **Data preprocessing and visualization** utilities
+- **Data preprocessing and visualization** utilities  
+- **Interactive Plotly v6 sibling cells** (`plotly>=6.0.0,<7.0.0`, `anywidget`) inserted directly after every Matplotlib/Seaborn rendering cell across all 228 plotting notebooks (642 cells total), tagged `plotly-v6` (`# Plotly v6 interactive version`). Each Plotly cell reuses variables already computed by the preceding cell (no duplicate training/model reloads); incomplete `*_helper.ipynb` challenge notebooks include matching syntactically valid `# TODO` Plotly v6 skeletons.
+
+### Environment Setup (`uv`)
+
+```bash
+uv sync
+```
 
 
 ## Get the Full Learning Experience
